@@ -1,0 +1,24 @@
+{
+  "descricao": "Whitelist de canais confiáveis sobre visto americano B1/B2 em pt-BR. Edite handles e video_ids; rode scripts/collect_youtube.py para baixar as transcrições.",
+  "pais": "US",
+  "tipos_visto": ["B1", "B2"],
+  "canais": [
+    {
+      "handle": "@exemplo-despachante-vistos",
+      "nome": "Exemplo Despachante de Vistos",
+      "confiavel": true,
+      "videos": [
+        { "video_id": "SUBSTITUA_ID_1", "tipo_visto": "B2", "titulo": "Como passar na entrevista do visto de turismo" },
+        { "video_id": "SUBSTITUA_ID_2", "tipo_visto": "B1", "titulo": "Visto de negócios: erros que reprovam" }
+      ]
+    },
+    {
+      "handle": "@exemplo-imigracao-eua",
+      "nome": "Exemplo Imigração EUA",
+      "confiavel": true,
+      "videos": [
+        { "video_id": "SUBSTITUA_ID_3", "tipo_visto": "B2", "titulo": "Comprovação de vínculo com o Brasil" }
+      ]
+    }
+  ]
+}

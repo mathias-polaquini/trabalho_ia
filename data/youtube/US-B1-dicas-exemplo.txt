@@ -1,0 +1,17 @@
+# fonte: youtube
+# canal: Exemplo Despachante de Vistos
+# url: https://www.youtube.com/watch?v=SUBSTITUA_ID_2
+# tipo_visto: B1
+# data_upload: 2025-08-20
+# AVISO: transcrição de exemplo (placeholder) para o MVP. Substitua por
+# transcrições reais coletadas via scripts/collect_youtube.py.
+
+Fala galera, vamos falar do visto de negócios B1 para os Estados Unidos. O erro
+número um é confundir B1 com autorização de trabalho: o B1 é para reuniões,
+conferências, negociação de contratos e consultas com parceiros. Você não pode
+ser contratado e receber salário de empresa americana com B1. Leve sempre uma
+carta da sua empresa explicando o objetivo e a duração da viagem, e quem custeia
+as despesas. Tenha clareza de que sua viagem é temporária e que você mantém
+vínculo de trabalho no Brasil. Uma agenda de reuniões ajuda a comprovar o
+propósito. Assim como no turismo, a comprovação de vínculo com o país de origem
+é decisiva para mostrar intenção de retorno.

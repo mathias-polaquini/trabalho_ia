@@ -1,0 +1,65 @@
+{
+  "dossie_id": "D-12345",
+  "pais": "US",
+  "tipo_visto": "B2",
+  "data_abertura": "2026-06-11",
+  "solicitante": {
+    "nome": "Joana Silva",
+    "idade": 34,
+    "nacionalidade": "BR",
+    "estado_civil": "casada"
+  },
+  "viagem": {
+    "proposito": "turismo",
+    "destino": "Estados Unidos (Nova York e Orlando)",
+    "ida": "2026-08-12",
+    "volta": "2026-08-27"
+  },
+  "documentos": [
+    {
+      "arquivo": "passaporte.pdf",
+      "tipo": "passaporte",
+      "texto_extraido": "República Federativa do Brasil. Passaporte nº BR123456. Titular: Joana Silva. Validade: 2028-01."
+    },
+    {
+      "arquivo": "ds160_confirmacao.pdf",
+      "tipo": "formulario_ds160",
+      "texto_extraido": "DS-160 Confirmation. Barcode AA00BB11CC22. Applicant: Joana Silva."
+    },
+    {
+      "arquivo": "taxa_mrv.pdf",
+      "tipo": "comprovante_pagamento_taxa_mrv",
+      "texto_extraido": "Comprovante de pagamento MRV. Valor USD 185. Ref. 9988776655."
+    },
+    {
+      "arquivo": "contracheques.pdf",
+      "tipo": "comprovante_financeiro",
+      "texto_extraido": "Holerites Jan/Fev/Mar 2026. Empregador: Acme Tecnologia Ltda. Salário líquido: R$ 12.000/mês. Admissão: 2023-02 (3 anos)."
+    },
+    {
+      "arquivo": "extrato_bancario.pdf",
+      "tipo": "comprovante_financeiro",
+      "texto_extraido": "Extrato dos últimos 3 meses. Saldo médio: R$ 45.000. Patrimônio estimado declarado: R$ 85.000."
+    },
+    {
+      "arquivo": "certidao_casamento.pdf",
+      "tipo": "comprovante_vinculo_brasil",
+      "texto_extraido": "Certidão de casamento. Cônjuge: Marcos Silva, residente no Brasil."
+    },
+    {
+      "arquivo": "reserva_hotel.pdf",
+      "tipo": "reserva_hospedagem",
+      "texto_extraido": "Reserva Hotel Manhattan 12/08 a 19/08; Hotel Orlando 19/08 a 27/08."
+    },
+    {
+      "arquivo": "passagens.pdf",
+      "tipo": "itinerario_viagem",
+      "texto_extraido": "Passagem aérea GRU->JFK 12/08/2026; retorno MCO->GRU 27/08/2026."
+    }
+  ],
+  "historico_viagem": [
+    { "pais": "AR", "ano": 2024 },
+    { "pais": "PT", "ano": 2023 }
+  ],
+  "observacoes": "Foto 5x5 ainda não anexada pela candidata."
+}

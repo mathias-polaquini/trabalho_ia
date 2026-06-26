@@ -1,0 +1,18 @@
+# fonte: youtube
+# canal: Exemplo Despachante de Vistos
+# url: https://www.youtube.com/watch?v=SUBSTITUA_ID_1
+# tipo_visto: B2
+# data_upload: 2025-09-15
+# AVISO: transcrição de exemplo (placeholder) para o MVP. Substitua por
+# transcrições reais coletadas via scripts/collect_youtube.py.
+
+Olá pessoal, hoje vou falar sobre como passar na entrevista do visto de turismo
+B2 para os Estados Unidos. A coisa mais importante que o cônsul avalia é o seu
+vínculo com o Brasil: emprego estável, família, imóvel, ou seja, motivos para
+você voltar. Leve comprovação de renda compatível com a viagem. Não precisa
+mostrar todos os documentos, mas tenha holerite, extrato bancário e carta do
+empregador em mãos. Responda com objetividade, sem decorar. Tenha um roteiro de
+viagem coerente com o período que você declarou no DS-160. Se você já viajou
+para outros países e voltou, isso conta muito a seu favor. Nunca minta na
+entrevista: inconsistência entre o que você fala e o que está no formulário é o
+que mais reprova. Mantenha a calma e seja claro sobre o propósito turístico.
